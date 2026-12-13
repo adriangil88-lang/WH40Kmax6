@@ -232,5 +232,17 @@
 "bytes": 235470,
 "fmt": "webp",
 "tipo": "FaceURL"
+},
+"41013": {
+"url": "https://assets.battlemaster.online/tts/terrain-plates/bundles/v1/battlemaster-04-bigrect-rugged.unity3d",
+"bytes": 143734,
+"fmt": "unity3d",
+"tipo": "AssetbundleURL"
+},
+"41021": {
+"url": "https://assets.battlemaster.online/tts/terrain-plates/v1/battlemaster-rugged-05-triangle-5mm-border.obj",
+"bytes": 130975,
+"fmt": "obj",
+"tipo": "MeshURL"
 }
 }
